@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+logs/
+*.log
+
+# Temp / runtime data
+tmpdata/
+recover-file/
+
+# Local database/runtime files
+client_db.json
+sever_db.json
+
+# Rust build output
+rust_project/target/
+
+# Client generated block data
+rust_data/client-data/data_item/
+rust_data/client-data/data_item_pirex/
+
+# Packed dataset outputs
+rust_data/server-data/*/snapshot/data.bin
+
+# Optional large local asset
+utils/dlp.bin
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
